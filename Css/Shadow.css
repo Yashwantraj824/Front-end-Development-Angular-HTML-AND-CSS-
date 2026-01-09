@@ -1,0 +1,17 @@
+.shadow{
+    text-shadow: 10px 10px 5px grey;
+}
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    box-shadow: inset 5px 5px 10px grey;
+    margin: 20px;
+}
+.shadow-box{
+    height: 50px;
+    width: 1000px;
+    background-color: lightgreen;
+    box-shadow: 5px 5px 10px grey;
+    text-shadow: 10px 10px 2px grey, 5px 20px 2px rgb(11, 43, 172);
+}

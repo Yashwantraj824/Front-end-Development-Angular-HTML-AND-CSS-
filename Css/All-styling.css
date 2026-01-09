@@ -1,0 +1,29 @@
+
+p{
+    font-family: 'arial';
+    font-size: 10px,large;
+    font-weight: bold;
+
+    text-decoration: underline;
+    text-transform: capitalize;
+    text-align: center;
+    text-shadow: 10px 10px 5px grey;
+    
+    box-shadow: inset 5px 5px 10px grey;
+    color: rgb(3, 3, 3);
+    background-color: bisque;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+
+    float:left;
+    overflow: auto;
+    letter-spacing: 2px;
+    word-spacing: 4px;
+    line-height: 1.5;
+    text-shadow: 2px 2px 5px grey;
+    box-shadow: 5px 5px 10px grey;
+    cursor: pointer;
+    opacity: 0.9;
+    transition: all 0.3s ease-in-out;
+}

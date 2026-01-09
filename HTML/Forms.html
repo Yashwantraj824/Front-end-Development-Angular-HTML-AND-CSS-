@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<head>
+    <title>Forms in HTML</title>
+    <link rel="iCON" href="../Image/iCON.webp" type="image/x-icon">
+</head>
+<body>
+    <form>
+        <h1>HTML Forms for User details</h1><br>
+        <label>Name :</label>
+        <input type="text" placeholder="Enter your name" minlength="5" maxlength="15" required><br><br>
+
+        <label >Email :</label>
+        <input type="email" placeholder="Enter your email" required><br><br>
+
+        <label>Phone number :</label>
+        <input type="text" id="phone number" placeholder="Enter your phone number" pattern="[0-9]{10}" required><br><br>
+
+        <label>Date of birth</label>
+        <input type="date" required><br><br>
+
+        <label>Nationality:</label>
+        <input type="radio" value="Indian" name="nationality" required>Indian
+        <input type="radio" value="Other" name="nationality" required>Other<br><br>
+
+        <label>If other nationality Mention</label>
+        <select>
+            <option value="Afganistan">Afghanistan</option>
+            <option value="Bangladesh">Bangladesh</option>
+            <option value="China">China</option>
+            <option value="England">England</option>
+            <option value="France">France</option>
+            <option value="Germany">Germany</option>
+            <option value="Italy">Italy</option>
+            <option value="Japan">Japan</option>
+            <option value="Korea">Korea</option>
+            <option value="Nepal">Nepal</option>
+            <option value="Pakistan">Pakistan</option>
+            <option value="Russia">Russia</option>
+            <option value="Srilanka">Srilanka</option>
+            <option value="USA">USA</option>
+
+        </select><br><br>
+
+        <label>Enter your round of CGPA:</label>
+        <input type="number" required><br><br>
+
+        <label>Select your Ug degree</label>
+        <input type="radio" name="degree" value="B.Tech" required>B.Tech
+        <input type="radio" name="degree" value="BE.CSE" required>BE.CSE    
+        <input type="radio" name="degree" value="B.Com" required>B.Com<br><br>
+
+        <input type="checkbox" required>
+        <label>I have accepted to submit my detail in the system interface</label><br><br>
+        
+        <label> Comments :</label>
+        <input type="text" placeholder="Enter your comments here" size="50"><br><br>
+        <input type="submit">
+        <input type="reset">
+    </form>
+</body>

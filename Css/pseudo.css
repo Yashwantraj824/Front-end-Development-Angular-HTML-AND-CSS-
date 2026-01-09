@@ -1,0 +1,50 @@
+/* Basic link styling */
+a:link{
+    color: #097ef3;
+    text-decoration: none;
+    padding: 5px;
+}
+
+/* Hover state - when mouse is over the element */
+a:hover {
+    color: #ff4400;
+    background-color: #f0f0f0;
+}
+
+/* Active state - when element is being clicked */
+a:active {
+    color: #0b15da;
+    background-color: #e0e0e0;
+}
+
+/* Focus state - when element receives focus (tab key) */
+a:focus {
+    outline: 2px solid #4CAF50;
+    color: #2e7d32;
+}
+
+/* Visited state - after link has been clicked */
+a:visited {
+    color: #e1370d;
+}
+
+/* Button example */
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #0066cc;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0052a3;
+}
+
+button:active {
+    background-color: #003d7a;
+}
+
+button:focus {
+    outline: 3px solid #4CAF50;
+}

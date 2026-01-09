@@ -1,0 +1,9 @@
+.broder{
+    border: 2px solid blue; 
+    border-top: 2px dashed red;
+    border-bottom: 5px dotted green;
+    border-style: solid;
+    border-color: black;
+    border-radius: 5px; 
+    border-width: 5px;
+}

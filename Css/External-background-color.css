@@ -1,0 +1,17 @@
+
+        body{
+            background-color: rgb(240, 240, 240);
+        }
+        h1{
+            color: rgb(5, 5, 5);
+            text-align: center;
+        }
+        .odd{
+            color: rgb(233, 20, 20);
+        } 
+        .even{
+            color: rgb(197, 121, 51);
+        }
+        #p2{
+            color: #291ec8;
+        }
